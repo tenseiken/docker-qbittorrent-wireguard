@@ -1,5 +1,5 @@
 # Based on the official qbittorrent-nox image
-FROM qbittorrentofficial/qbittorrent-nox:5.3.1-lt1-1
+FROM qbittorrentofficial/qbittorrent-nox:5.3.2-lt1-1
 
 WORKDIR /opt
 
